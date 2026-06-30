@@ -11,7 +11,7 @@
  *    </div>
  * </div>
  * 
- * 
+ * ReactElement(object) => HTML(Browser Understands)
  */
 
 const parent = React.createElement(
