@@ -1,1 +1,20 @@
-# Namaste React🚀
+# Namaste React 🚀
+
+# Parcel
+- Dev build
+- Local Server
+- HMR = Hot Module Replacement (refresh)
+- File watching Algo - written in C++
+- Caching - Faster Builds
+- Image Optimization
+- Minification
+- Bundling
+- Compress
+- Consistent Hashing
+- Code Splitting
+- Differential Bundling - support older browsers
+- Diagnostic
+- HTTPs
+- Error Handling
+- Tree Shaking - remove unused code
+- Different dev and prod bundles
