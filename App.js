@@ -7,8 +7,14 @@ const heading = React.createElement(
   "Namaste React 🚀"
 );
 
-console.log(heading)
+console.log(heading); // object
+
+// JSX - is not HTML in JS (HTML like syntax or XML like synatx)
+
+const jsxHeading = <h1>Namaste React using JSX</h1>;
+
+console.log(jsxHeading)
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
-root.render(heading);
+root.render(jsxHeading);
