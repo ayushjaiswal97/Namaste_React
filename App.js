@@ -1,27 +1,12 @@
 import React from "react";
-import ReactDOM from "react-dom/client"
+import ReactDOM from "react-dom/client";
 
-const parent = React.createElement(
-  "div",
-  { id: "parent" },
- [ React.createElement(
-    "div",
-    { id: "child1" },
-    [
-      React.createElement("h1", {}, "This is Namsate react"),
-      React.createElement("h2", {}, "By Akahay Saini"),
-    ],
-  ),
-React.createElement(
-    "div",
-    { id: "child2" },
-    [
-      React.createElement("h1", {}, "I'm h1 tag"),
-      React.createElement("h2", {}, "I'm h2 tag"),
-    ],
-  )],
+const heading = React.createElement(
+  "h1",
+  {id:"heading"},
+  "Namaste React 🚀"
 );
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
-root.render(parent);
+root.render(heading);
