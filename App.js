@@ -1,16 +1,18 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-const Title = (
+const Title = () => (
     <h1 className="heading" tabIndex="5">
-      This is a Title Component.
+      This is a Title component.
     </h1>
 )
 
-// Component Composition
 const HeadingComponent = () => (
   <div id="container">
-    {Title}
+    {/* <Title></Title>  same as a <Title/> */}
+    <Title></Title>
+    <Title />
+    {Title()}
     <h1>Namaste React Functional component</h1>
   </div>
 )
