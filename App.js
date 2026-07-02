@@ -48,9 +48,10 @@ const Header = () => {
 };
 
 
-const RestaurantCard = (props) => { 
+const RestaurantCard = ({resName,cuisine}) => {
+  const {resName, cuisine} = props;
   console.log(props);
-  
+
   return(
     <div className="res-card" style={{ backgroundColor : "#f0f0f0"}}>
       <img
