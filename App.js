@@ -48,7 +48,9 @@ const Header = () => {
 };
 
 
-const RestaurantCard = () => {
+const RestaurantCard = (props) => { 
+  console.log(props);
+  
   return(
     <div className="res-card" style={{ backgroundColor : "#f0f0f0"}}>
       <img
@@ -56,8 +58,8 @@ const RestaurantCard = () => {
         alt="res-logo" 
         src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/zlbg7ordvuiyavvqrfho" 
       />
-      <h3>Mansarovar Sweets</h3>
-      <h4>Sweets, South Indian</h4>
+      <h3>{props.resName}</h3>
+      <h4>{props.cuisine}</h4>
       <h4>4.3</h4>
       <h4>30-40 mins</h4>
     </div>
@@ -69,15 +71,14 @@ const Body = () => {
     <div className="body">
       <div className="search">Serach</div>
       <div className="res-container">
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
-        <RestaurantCard/>
+        <RestaurantCard
+         resName="KFC" 
+         cuisine="Burger"
+         />
+        <RestaurantCard
+         resName="Burger King" 
+         cuisine="Burger"
+        />
       </div>
     </div>
   );
