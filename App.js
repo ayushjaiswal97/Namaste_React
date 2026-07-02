@@ -1,21 +1,20 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-  // React component
-  // Class based component
-  // Functional based components
+const Title = () => (
+    <h1 className="heading" tabIndex="5">
+      This is Title component
+    </h1>
+)
 
-  // Functional based component
-
-  const Header = () => {
-    return <h1 className="heading">Namaste React Functional component</h1>
-  };
-
-  const Header2 = () => (
-    <h1 className="">Namaste from Functional component🚀</h1>
-  )
-  
+// Component Composition
+const HeadingComponent = () => (
+  <div id="container">
+    <Title />
+    <h1>Namaste React Functional component</h1>
+  </div>
+)
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
-root.render(<Header2/>);
+root.render(<HeadingComponent/>);
