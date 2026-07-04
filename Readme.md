@@ -19,3 +19,22 @@
 - Error Handling
 - Tree Shaking - remove unused code
 - Different dev and prod bundles
+
+# Food Ordering App - yummzi
+/**
+ *
+ * Header
+ * -Logo
+ * -nav Items
+ * Body
+ * - Serach
+ * - Serach btn
+ * - Restaurant Container
+ * - Restaurant card
+ * Footer
+ * Copy Right
+ * - Links (social media)
+ * - Address
+ * - Contact
+ *
+ */

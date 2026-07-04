@@ -1,5 +1,6 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import Header from "./components/Header";
 
 const Title = () => (
   <h1 className="heading" tabIndex="5">
@@ -7,24 +8,6 @@ const Title = () => (
   </h1>
 );
 
-/**
- * Food ordering Application
- *
- * Header
- * -Logo
- * -nav Items
- * Body
- * - Serach
- * - Serach btn
- * - Restaurant Container
- * - Restaurant card
- * Footer
- * Copy Right
- * - Links (social media)
- * - Address
- * - Contact
- *
- */
 
 const Header = () => {
   return (
