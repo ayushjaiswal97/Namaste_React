@@ -15,7 +15,7 @@ const Body = () => {
              onClick={()=>{
                // Filter logic here
                const filterList = listOfRestaturant.filter(
-                    (res) => res.info.avgRating > 4.3
+                    (res) => res.info.avgRating > 4
                );
               setListOfRestaurant(filterList);
              }}
