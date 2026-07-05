@@ -38,3 +38,15 @@
  * - Contact
  *
  */
+
+ Two types of Export/Import
+
+ - Default Export/Import
+
+ export default <name of variable>
+ export default Component (component = variable)
+
+ - Named Export/Import
+
+export const Component;
+import {Componen} from "path";

@@ -1,7 +1,7 @@
 import RestaurantCard from "./RestaurantCard"; 
 import resLists from "../utils/mockData";
 
-const Body = () => {
+export const Body = () => {
 
 // Normal JS Variable
   let listOfRestaturant = [
@@ -76,4 +76,4 @@ const Body = () => {
   );
 };
 
-export default Body;
+// export default Body;
