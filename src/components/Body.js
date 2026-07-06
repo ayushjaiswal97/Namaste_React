@@ -1,10 +1,10 @@
 import RestaurantCard from "./RestaurantCard";
-import resLists from "../utils/mockData";
+
 import { useEffect, useState } from "react";
 
 const Body = () => {
   // Local State Variable - Super powerfull variable
-  const [listOfRestaturant, setListOfRestaurant] = useState(resLists);
+  const [listOfRestaturant, setListOfRestaurant] = useState([]);
 
   useEffect(() => {
     fetchData();
@@ -15,7 +15,7 @@ const Body = () => {
     );
 
     const json = await data.json();
-    console.log(json)
+    setListOfRestaurant(json.data.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants)
   }
 
   return (
