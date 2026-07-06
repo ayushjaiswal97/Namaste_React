@@ -6,11 +6,11 @@ const Body = () => {
   // Local State Variable - Super powerfull variable
   const [listOfRestaturant, setListOfRestaurant] = useState(resLists);
 
-  // useEffect
-
   useEffect(() => {
     console.log("UseEffect called")
-  },[])
+  },[]);
+
+  console.log("Body render")
 
   return (
     <div className="body">
