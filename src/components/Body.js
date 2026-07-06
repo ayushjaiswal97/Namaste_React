@@ -16,6 +16,10 @@ const Body = () => {
 
     const json = await data.json();
     setListOfRestaurant(json.data.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants)
+  };
+
+  if(listOfRestaturant.length === 0){
+    return <h1>Loading.....</h1>
   }
 
   return (
