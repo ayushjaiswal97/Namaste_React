@@ -1,6 +1,6 @@
 import RestaurantCard from "./RestaurantCard";
-
 import { useEffect, useState } from "react";
+import Shimmer from "./Shimmer";
 
 const Body = () => {
   // Local State Variable - Super powerfull variable
@@ -19,7 +19,7 @@ const Body = () => {
   };
 
   if(listOfRestaturant.length === 0){
-    return <h1>Loading.....</h1>
+    return <Shimmer />
   }
 
   return (
