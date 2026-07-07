@@ -4,7 +4,8 @@ import Shimmer from "./Shimmer";
 
 const Body = () => {
   // Local State Variable - Super powerfull variable
-  const [listOfRestaturant, setListOfRestaurant] = useState([]);
+  const [listRestaurant, setListOfRestaurant] = useState([]);
+ const [filterRestaurant, setFilterRestaurant] = useState([]);
 
   const [searchText, setSearchText] = useState("");
 
@@ -18,18 +19,19 @@ const Body = () => {
 
   const fetchData = async () => {
     const data = await fetch(
-      "https://www.swiggy.com/dapi/restaurants/list/v5?lat=23.692664&lng=86.1661311&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
+      "https://www.swiggy.com/dapi/restaurants/list/v5?lat=23.062017821881533&lng=72.54186391723825&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
     );
 
     const json = await data.json();
     // Optional chaining
     setListOfRestaurant(
-      json.data.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants,
+      json.data.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants
     );
+    setFilterRestaurant(json.data.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants)
   };
 
   // Conditional rendering
-  return listOfRestaturant.length === 0 ? (
+  return listRestaurant.length === 0 ? (
     <Shimmer />
   ) : (
     <div className="body">
@@ -50,16 +52,16 @@ const Body = () => {
             // searchText
             console.log(searchText)
 
-            const filteredRestaurants = listOfRestaturant.filter((res) => 
+            const filteredRestaurants = listRestaurant.filter((res) => 
             res.info.name.toLowerCase().includes(searchText.toLowerCase()));
-            setListOfRestaurant(filteredRestaurants);
+            setFilterRestaurant(filteredRestaurants);
            }}>Search</button>
         </div>
         <button
           className="filter-btn"
           onClick={() => {
             // Filter logic here
-            const filterList = listOfRestaturant.filter(
+            const filterList = listRestaurant.filter(
               (res) => res.info.avgRating > 4.3,
             );
             setListOfRestaurant(filterList);
@@ -69,7 +71,7 @@ const Body = () => {
         </button>
       </div>
       <div className="res-container">
-        {listOfRestaturant.map((restaurant) => (
+        {filterRestaurant.map((restaurant) => (
           <RestaurantCard key={restaurant.info.id} resData={restaurant} />
         ))}
       </div>
