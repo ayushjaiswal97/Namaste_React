@@ -6,6 +6,12 @@ const Body = () => {
   // Local State Variable - Super powerfull variable
   const [listOfRestaturant, setListOfRestaurant] = useState([]);
 
+  const [searchText, setSearchText] = useState("");
+
+  // Whenever satate variables updates, react triggers a recomciliation cycle(re-render the component)
+
+  console.log("Body Rendered");
+
   useEffect(() => {
     fetchData();
   }, []);
@@ -28,6 +34,27 @@ const Body = () => {
   ) : (
     <div className="body">
       <div className="filter">
+        <div className="search">
+          <input 
+           type="text"
+           placeholder="search"
+           className="search-box"
+           value={searchText}
+           onChange={(e)=>{
+            setSearchText(e.target.value)
+           }}
+           />
+           <button className="search-btn"
+           onClick={()=>{
+            // filters the restaurant cards and update the UI
+            // searchText
+            console.log(searchText)
+
+            const filteredRestaurants = listOfRestaturant.filter((res) => 
+            res.info.name.toLowerCase().includes(searchText.toLowerCase()));
+            setListOfRestaurant(filteredRestaurants);
+           }}>Search</button>
+        </div>
         <button
           className="filter-btn"
           onClick={() => {
