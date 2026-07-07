@@ -199,3 +199,8 @@ body {
     background-position: -200% 0;
   }
 }
+
+.login{
+  padding: 5px 15px;
+  cursor: pointer;
+}

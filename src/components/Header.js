@@ -1,6 +1,9 @@
 import { LOGO_URL } from "../utils/constant";
 
 const Header = () => {
+
+  let btnLogin = "Login";
+
   return (
     <div className="header">
       <div className="logo-container">
@@ -15,6 +18,11 @@ const Header = () => {
           <li>About Us</li>
           <li>Contact Us</li>
           <li>🛒</li>
+          <button className="login" 
+          onClick={()=>{
+            btnLogin = "Logout";
+            console.log(btnLogin)
+          }}>{btnLogin}</button>
         </ul>
       </div>
     </div>
