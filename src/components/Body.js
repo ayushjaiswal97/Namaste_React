@@ -15,14 +15,17 @@ const Body = () => {
     );
 
     const json = await data.json();
+    // Optional chaining
     setListOfRestaurant(json.data.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants)
   };
 
+  // Conditional rendering
   if(listOfRestaturant.length === 0){
     return <Shimmer />
   }
 
-  return (
+  return listOfRestaturant.length === 0 ? <Shimmer /> 
+    :(
     <div className="body">
       <div className="filter">
         <button
