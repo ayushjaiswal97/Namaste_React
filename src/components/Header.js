@@ -1,8 +1,10 @@
+import { useState } from "react";
 import { LOGO_URL } from "../utils/constant";
 
 const Header = () => {
 
-  let btnLogin = "Login";
+  const [btnNameReact, setBtnNameReact] = useState("Login");
+  console.log("Header render")
 
   return (
     <div className="header">
@@ -20,9 +22,9 @@ const Header = () => {
           <li>🛒</li>
           <button className="login" 
           onClick={()=>{
-            btnLogin = "Logout";
-            console.log(btnLogin)
-          }}>{btnLogin}</button>
+            setBtnNameReact("Logout");
+            console.log(btnNameReact)
+          }}>{btnNameReact}</button>
         </ul>
       </div>
     </div>
