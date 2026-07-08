@@ -3,7 +3,14 @@ import { CDN_URL } from "../utils/constant";
 const RestaurantCard = (props) => {
   const { resData } = props;
 
-  const { name, cuisines, costForTwo, avgRating, sla ,cloudinaryImageId } = resData.info;
+  const { 
+    name, 
+    cuisines, 
+    costForTwo, 
+    avgRating, 
+    sla ,
+    cloudinaryImageId 
+  } = resData.info;
 
   return (
     <div className="res-card" style={{ backgroundColor: "#f0f0f0" }}>

@@ -19,7 +19,7 @@ const Body = () => {
 
   const fetchData = async () => {
     const data = await fetch(
-      "https://www.swiggy.com/dapi/restaurants/list/v5?lat=23.062017821881533&lng=72.54186391723825&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
+      "https://corsproxy.io/?https://www.swiggy.com/dapi/restaurants/list/v5?lat=23.692664&lng=86.1661311&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
     );
 
     const json = await data.json();
@@ -64,7 +64,8 @@ const Body = () => {
             const filterList = listRestaurant.filter(
               (res) => res.info.avgRating > 4.3,
             );
-            setListOfRestaurant(filterList);
+            setFilterRestaurant(filterList);
+            console.log(filterList);
           }}
         >
           Top Rated restaurant
